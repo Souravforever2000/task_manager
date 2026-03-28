@@ -1,0 +1,130 @@
+# ================================================
+#           🌟 ULTIMATE .GITIGNORE 🌟
+#         For Flutter App Development
+# ================================================
+
+# ──────────────── Flutter & Dart ────────────────
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+lib/generated_plugin_registrant.dart
+
+# Pubspec Lock: Keep for apps (important!)
+!pubspec.lock
+
+# Flutter SDK (if using FVM)
+.fvm/
+.fvm/flutter_sdk
+
+# API docs (optional)
+doc/api/
+**/doc/api/
+
+# Env files (keep secrets out of Git)
+.env
+.env.*
+
+# Generated JS (in case of Dart2JS)
+*.dart.js
+*.info.json
+*.js
+*.js_
+*.js.deps
+*.js.map
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
+
+# ──────────────── Android ────────────────
+android/.gradle/
+android/captures/
+android/key.properties
+android/local.properties
+android/.cxx/
+**/android/**/gradle-wrapper.jar
+**/android/**/GeneratedPluginRegistrant.java
+*.apk
+*.jks
+*.keystore
+*.hprof
+output.json
+
+# Android Studio build variants
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ──────────────── iOS & macOS ────────────────
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+ios/.generated/
+ios/.symlinks/
+ios/Pods/
+ios/xcuserdata/
+ios/**/.DS_Store
+ios/**/DerivedData/
+ios/**/.sconsign.dblite
+ios/**/.tags*
+ios/**/.vagrant/
+**/ios/Flutter/.last_build_id
+
+macos/Pods/
+macos/xcuserdata/
+
+# ──────────────── Xcode ────────────────
+*.xcworkspace
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+*.xcuserstate
+*.xcuserdatad
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# ──────────────── IDEs ────────────────
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# VSCode (optional – include if configs are personal)
+.vscode/
+
+# ──────────────── Miscellaneous ────────────────
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Crash logs
+hs_err_pid*
+replay_pid*
+
+# ──────────────── Fastlane (optional) ────────────────
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
